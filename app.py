@@ -81,4 +81,5 @@ if uploaded_file:
     st.plotly_chart(fig, use_container_width=True)
 
 else:
+
     st.info("왼쪽 사이드바에서 엑셀 파일을 업로드하면 분석이 시작됩니다.")
